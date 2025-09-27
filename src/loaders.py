@@ -1,4 +1,3 @@
-# src/loaders.py
 import pandas as pd
 from langdetect import detect
 from docx import Document
